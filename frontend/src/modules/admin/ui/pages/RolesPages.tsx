@@ -48,7 +48,7 @@ const RolesPages = () => {
       label: "Inactivar",
       color: BUTTON_COLORS.RED,
       permission: PERMISSIONS.ADMIN.INACTIVATE_ROLES,
-      onClick: (role) => { },
+      onClick: () => { },
     },
   ];
 

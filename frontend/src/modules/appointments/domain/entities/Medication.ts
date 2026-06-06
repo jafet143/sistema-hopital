@@ -2,7 +2,7 @@ export type Medication = {
     id: number;
     commercialName: string;
     activeIngredient: string;
-    stock?: number;
+    stock: number;
     medicalUnit: string;
     dosage?: string;
     quantity?: number;

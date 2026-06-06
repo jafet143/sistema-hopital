@@ -1,9 +1,7 @@
 import type { Appointment } from "../../domain/entities/Appointment";
 import type {
-    AppointmentRequestDTO,
     AppointmentResponseDTO,
     PaginatedAppointmentsDTO,
-    CreateAppointmentRequestDTO
 } from "../../domain/dto/AppointmentDTO";
 import { paginatedMapper } from "@/shared/infrastructure/mappers/paginatedMapper";
 

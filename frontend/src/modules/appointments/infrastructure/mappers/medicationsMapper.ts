@@ -34,6 +34,7 @@ export function treatmentMedicationToDomain(
         id: dto.idMedicamento,
         commercialName: dto.nombreComercial,
         activeIngredient: dto.principioActivo,
+        stock: 0,
         quantity: dto.cantidad,
         medicalUnit: dto.unidadMedida,
         dosage: dto.dosis,

@@ -4,7 +4,7 @@ import { createApiClient } from "@/shared/http/createApiClient";
 
 
 import type { PermissionsRepository } from "../../application/interfaces/PermissionRepository";
-import { createPermissionToDomain, paginatedPermissionsToDomain, permissionToDomain, permissionsToDomain } from "../mappers/permissionMapper";
+import { createPermissionToDomain, paginatedPermissionsToDomain, permissionsToDomain } from "../mappers/permissionMapper";
 import type { CreatePermissionResponseDTO, PermissionResponseDTO, CreatePermissionRequestDTO, UpdatePermissionRequestDTO, PaginatedPermissionsDTO } from "../../domain/dto/PermissionDTO";
 
 import { API_ROUTES } from "@/shared/utils/apiRoutes";

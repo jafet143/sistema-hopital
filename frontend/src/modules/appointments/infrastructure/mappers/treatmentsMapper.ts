@@ -5,7 +5,7 @@ import type {
 } from "../../domain/dto/TreatmentDTO";
 
 import { paginatedMapper } from "@/shared/infrastructure/mappers/paginatedMapper";
-import { medicationToDomain, medicationsToDomain, treatmentsMedicationToDomain } from "./medicationsMapper";
+import { treatmentsMedicationToDomain } from "./medicationsMapper";
 
 export function treatmentToDomain(
     dto: TreatmentResponseDTO

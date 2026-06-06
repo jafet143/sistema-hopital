@@ -73,7 +73,7 @@ export function createAuthRepository(http: HttpClient): AuthRepository {
 
       const body = new URLSearchParams(dtoBody);
 
-      const dto = await http.request<void>({
+      await http.request<void>({
         url: API_ROUTES.KEYCLOAK_LOGOUT,
         method: "POST",
         headers: {

@@ -49,7 +49,10 @@ export const useSessionManager = (warnBeforeMs = 60_000) => {
     const warningAt = timeLeft - warnBeforeMs;
 
     let warningTimer: ReturnType<typeof setTimeout> | undefined;
-    let expireTimer: ReturnType<typeof setTimeout> | undefined;
+    const expireTimer: ReturnType<typeof setTimeout> = setTimeout(() => {
+      setShowRenewModal(false);
+      clearSession();
+    }, timeLeft);
 
     // warning modal
     if (warningAt > 0) {
@@ -60,15 +63,9 @@ export const useSessionManager = (warnBeforeMs = 60_000) => {
       setShowRenewModal(true);
     }
 
-    // 
-    expireTimer = setTimeout(() => {
-      setShowRenewModal(false); 
-      clearSession(); // logout real
-    }, timeLeft);
-
     return () => {
       if (warningTimer) clearTimeout(warningTimer);
-      if (expireTimer) clearTimeout(expireTimer);
+      clearTimeout(expireTimer);
     };
   }, [
     hasHydrated,

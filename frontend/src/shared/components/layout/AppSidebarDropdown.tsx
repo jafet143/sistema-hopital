@@ -132,6 +132,7 @@ const AppSidebarDropdown = ({
                       key={route.path}
                       to={route.path}
                       label={route.label}
+                      icon={route.icon}
                     />
                   );
                 }

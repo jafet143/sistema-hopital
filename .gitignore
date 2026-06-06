@@ -1,3 +1,4 @@
 .env
 *.env
 .env.*
+etl/logs/*.log

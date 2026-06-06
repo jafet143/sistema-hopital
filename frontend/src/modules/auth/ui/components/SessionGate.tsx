@@ -11,7 +11,7 @@ export default function SessionGate() {
     renew,
     forceLogout,
     close,
-    loading,
+    renewing,
   } = useSessionManager(60_000);
 
   const { toast, showToast, hideToast } = useToast();
@@ -31,7 +31,7 @@ export default function SessionGate() {
     <>
       <SessionRenewModal
         open={showRenewModal}
-        loading={loading}
+        loading={renewing}
         onRenew={handleRenew}
         onLogout={handleLogout}
         onClose={close}

@@ -1,9 +1,14 @@
 export class HttpError extends Error {
+  status: number;
+  body?: string;
+
   constructor(
-    public status: number,
-    public body?: string
+    status: number,
+    body?: string
   ) {
     super(`HTTP_${status}`);
     this.name = "HttpError";
+    this.status = status;
+    this.body = body;
   }
 }

@@ -82,6 +82,7 @@ export const adminRoutes: SidebarRoute[] = [
       {
         path: "appointments/new",
         element: AppointmentFormPage,
+        label: "Crear cita",
         showInSidebar: false,
         permissions: [PERMISSIONS.APPOINTMENT.CREATE],
       },
@@ -89,6 +90,7 @@ export const adminRoutes: SidebarRoute[] = [
       {
         path: "appointments/:id",
         element: AppointmentDetailsPage,
+        label: "Detalle cita",
         showInSidebar: false,
         permissions: [PERMISSIONS.APPOINTMENT.VIEW_DETAIL],
       },
@@ -96,12 +98,14 @@ export const adminRoutes: SidebarRoute[] = [
       {
         path: "appointments/:id/edit",
         element: AppointmentFormPage,
+        label: "Editar cita",
         showInSidebar: false,
         permissions: [PERMISSIONS.APPOINTMENT.EDIT],
       },
       {
         path: "appointments/:id/attend",
         element: AttendAppointmentPage,
+        label: "Atender cita",
         showInSidebar: false,
         permissions: [PERMISSIONS.APPOINTMENT.EDIT],
       },

@@ -124,7 +124,7 @@ const PermissionsPage = () => {
       label: "Inactivar",
       color: BUTTON_COLORS.RED,
       permission: PERMISSIONS.ADMIN.PERMISSIONS_INACTIVATE,
-      onClick: (p) => { },
+      onClick: () => { },
       // onClick: (p) => toggleInactive(p.id),
     },
   ];

@@ -3,7 +3,6 @@ import type { ApiResponse } from "@/shared/http/ApiResponse";
 import { createApiClient } from "@/shared/http/createApiClient";
 
 import type {
-    AppointmentRequestDTO,
     AppointmentResponseDTO,
     PaginatedAppointmentsDTO,
     CreateAppointmentRequestDTO

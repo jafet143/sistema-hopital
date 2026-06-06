@@ -1,5 +1,3 @@
-import { APPOINTMENT_PERMISSIONS } from "@/modules/appointments/ui/utils/appointmentsPermissions";
-
 export const API_ROUTES = {
   // AUTH
   KEYCLOAK_LOGIN: '/realms/hotel-db/protocol/openid-connect/token',

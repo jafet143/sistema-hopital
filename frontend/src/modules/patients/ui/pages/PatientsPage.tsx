@@ -12,7 +12,6 @@ import { useToast } from "@/shared/hooks/useToast";
 import { TOAST_TYPES } from "@/shared/types/ToastType";
 import { BUTTON_COLORS } from "@/shared/types/button/ButtonTypes";
 import { PERMISSIONS } from "@/shared/utils/permissions";
-import CanAccess from "@/shared/components/permissions/CanAccess";
 
 import {
   faUserPlus,
@@ -70,7 +69,7 @@ const PatientsPage = () => {
     }));
   }, [filteredPatients]);
 
-  const toggleStatus = (id: number) => {
+  const toggleStatus = () => {
     showToast("Acción pendiente backend", TOAST_TYPES.SUCCESS);
   };
 
@@ -103,7 +102,7 @@ const PatientsPage = () => {
       icon: faUserSlash,
       color: BUTTON_COLORS.RED,
       permission: PERMISSIONS.PATIENT.INACTIVATE_PATIENTS,
-      onClick: (p: Patient) => toggleStatus(p.id)
+      onClick: () => toggleStatus()
     }
   ];
 
@@ -163,7 +162,7 @@ const PatientsPage = () => {
         </div>
 
         <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
-          <DataTable<any>
+          <DataTable<Patient & { generoLabel: string }>
             columns={[
               { key: "nombre", label: "Nombre", sortable: true },
               { key: "apellido", label: "Apellidos", sortable: true },

@@ -14,6 +14,8 @@ RUN mvn clean package -DskipTests
 
 FROM eclipse-temurin:26-jre-noble
 
+RUN apt-get update && apt-get install -y wget && rm -rf /var/lib/apt/lists/*
+
 RUN groupadd -r spring && useradd -r -g spring spring
 
 WORKDIR /app

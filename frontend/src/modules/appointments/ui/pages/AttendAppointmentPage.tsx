@@ -61,7 +61,7 @@ const AttendAppointmentPage = () => {
             nombreComercial: med.commercialName,
             principioActivo: med.activeIngredient,
             unidadMedida: med.medicalUnit,
-            stockTotal: med.stock
+            stockTotal: med.stock ?? 0
         }));
 
     const {

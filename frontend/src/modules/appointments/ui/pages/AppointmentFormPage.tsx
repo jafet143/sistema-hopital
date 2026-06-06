@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useState } from "react";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 
 import Button from "@/shared/components/forms/Button";
@@ -7,28 +7,11 @@ import Select from "@/shared/components/forms/Select";
 import FormField from "@/shared/components/forms/FormField";
 import DataList from "@/shared/components/forms/DataList";
 
-type Patient = {
-  id: string;
-  name: string;
-  code: string;
-};
-
 // const mockPatients: Patient[] = [
 //   { id: "p1", name: "Juan Pérez", code: "EXP-0001" },
 //   { id: "p2", name: "María López", code: "EXP-0002" },
 //   { id: "p3", name: "Carlos Ruiz", code: "EXP-0003" }
 // ];
-
-type Appointment = {
-  id: string;
-  patientId: string;
-  doctorId: string;
-  start: string;
-  end: string;
-  reason: string;
-  status: string;
-};
-
 
 type FormState = {
   patientId: string;

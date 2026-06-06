@@ -1,6 +1,4 @@
 import type { AuthRepository } from "../interfaces/AuthRepository";
-import type { User } from "../../domain/entities/User";
-import { PERMISSIONS } from "@/shared/utils/permissions";
 export const loginUser = async (
   repo: AuthRepository,
   username: string,

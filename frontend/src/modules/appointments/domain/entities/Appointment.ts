@@ -1,5 +1,3 @@
-import type { Medication } from "./Medication";
-
 export type Appointment = {
   id: number;
   startDate: string;
