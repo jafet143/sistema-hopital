@@ -26,8 +26,8 @@ const AppSidebarItem = ({
 
           ${
             isActive
-              ? "bg-cyan-500 text-white shadow-lg"
-              : "text-slate-300 hover:bg-slate-800 hover:text-white"
+              ? "bg-emerald-600 text-white shadow-lg shadow-emerald-600/20"
+              : "text-slate-600 hover:bg-emerald-50 hover:text-emerald-700"
           }
         `
       }

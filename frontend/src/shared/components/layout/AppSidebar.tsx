@@ -77,12 +77,14 @@ const AppSidebar = ({
           fixed lg:static top-0 left-0 z-50
           h-screen
           w-72
-          bg-slate-900
-          text-white
+          bg-white
+          text-slate-800
           flex
           flex-col
           border-r
-          border-slate-800
+          border-emerald-100
+          shadow-xl
+          shadow-emerald-950/5
           transition-transform
           duration-300
 
@@ -102,7 +104,7 @@ const AppSidebar = ({
             justify-between
             px-6
             border-b
-            border-slate-800
+            border-emerald-100
           "
         >
 
@@ -113,11 +115,12 @@ const AppSidebar = ({
                 w-11
                 h-11
                 rounded-2xl
-                bg-cyan-500
+                bg-emerald-600
                 flex
                 items-center
                 justify-center
                 shadow-lg
+                shadow-emerald-600/25
               "
             >
 
@@ -130,11 +133,11 @@ const AppSidebar = ({
 
             <div>
 
-              <h1 className="font-bold text-lg leading-none">
+              <h1 className="font-bold text-lg leading-none text-slate-950">
                 {title}
               </h1>
 
-              <p className="text-slate-400 text-sm mt-1">
+              <p className="text-emerald-700 text-sm mt-1">
                 {subtitle}
               </p>
 
@@ -149,7 +152,8 @@ const AppSidebar = ({
               w-10
               h-10
               rounded-xl
-              hover:bg-slate-800
+              hover:bg-emerald-50
+              text-slate-500
             "
           >
 
@@ -200,7 +204,7 @@ const AppSidebar = ({
 
         </nav>
 
-        <div className="p-4 border-t border-slate-800">
+        <div className="p-4 border-t border-emerald-100">
 
           <button
             onClick={logout}
@@ -212,8 +216,8 @@ const AppSidebar = ({
               px-4
               py-3
               rounded-xl
-              hover:bg-red-500/20
-              text-red-400
+              hover:bg-red-50
+              text-red-500
               transition-all
               duration-200
             "

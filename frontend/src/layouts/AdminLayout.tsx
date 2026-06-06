@@ -19,11 +19,11 @@ const AdminLayout = () => {
   ] = useState(false);
 
   return (
-    <div className="h-screen flex bg-slate-100 overflow-hidden">
+    <div className="h-screen flex bg-[#f6faf9] overflow-hidden">
 
       <AppSidebar
-        title="MediCore"
-        subtitle="Sistema Hospitalario"
+        title="Clinica Nova"
+        subtitle="Gestion asistencial"
         routes={adminRoutes}
         open={sidebarOpen}
         onClose={() =>
@@ -47,6 +47,7 @@ const AdminLayout = () => {
             overflow-auto
             p-4
             md:p-6
+            bg-[radial-gradient(circle_at_top_right,#d1fae5_0,transparent_32%),linear-gradient(180deg,#f8fafc_0%,#eef7f4_100%)]
           "
         >
           <Outlet />

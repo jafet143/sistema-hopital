@@ -76,9 +76,9 @@ const AppSidebarDropdown = ({
           px-4
           py-3
           rounded-xl
-          text-slate-300
-          hover:bg-slate-800
-          hover:text-white
+          text-slate-600
+          hover:bg-emerald-50
+          hover:text-emerald-700
           transition-all
           duration-200
         "

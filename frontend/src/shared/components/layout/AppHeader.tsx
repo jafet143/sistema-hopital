@@ -24,15 +24,17 @@ const AppHeader = ({
     <header
       className="
         h-20
-        bg-white
+        bg-white/85
+        backdrop-blur
         border-b
-        border-slate-200
+        border-emerald-100
         px-4
         md:px-6
         flex
         items-center
         justify-between
         shadow-sm
+        shadow-emerald-950/5
         shrink-0
       "
     >
@@ -47,11 +49,11 @@ const AppHeader = ({
             h-11
             rounded-xl
             border
-            border-slate-200
+            border-emerald-100
             flex
             items-center
             justify-center
-            hover:bg-slate-100
+            hover:bg-emerald-50
           "
         >
 
@@ -68,7 +70,7 @@ const AppHeader = ({
               text-lg
               md:text-2xl
               font-bold
-              text-slate-800
+              text-slate-900
             "
           >
             {title}
@@ -78,7 +80,7 @@ const AppHeader = ({
             className="
               hidden
               md:block
-              text-slate-500
+              text-emerald-700
               text-sm
               mt-1
             "
@@ -97,7 +99,7 @@ const AppHeader = ({
             flex
             items-center
             gap-3
-            bg-slate-100
+            bg-emerald-50
             px-2
             md:px-4
             py-2
@@ -110,7 +112,7 @@ const AppHeader = ({
               w-10
               h-10
               rounded-full
-              bg-cyan-500
+              bg-emerald-600
               text-white
               flex
               items-center
@@ -128,7 +130,7 @@ const AppHeader = ({
             <p
               className="
                 font-semibold
-                text-slate-800
+                text-slate-900
                 leading-none
               "
             >
@@ -138,7 +140,7 @@ const AppHeader = ({
             <p
               className="
                 text-sm
-                text-slate-500
+                text-emerald-700
                 mt-1
                 capitalize
               "
